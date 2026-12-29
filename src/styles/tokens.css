@@ -1,0 +1,38 @@
+:root {
+  /* Color Palette — Dark Editorial Specification */
+  --bg: #0B0C0D;
+  --surface: #121416;
+  --surface-2: #191C1F;
+  --text: #F2F0EA;
+  --muted: #A2A6A3;
+  --subtle: #8C928E;
+  --line: rgba(242, 240, 234, 0.14);
+  --line-strong: rgba(242, 240, 234, 0.28);
+  --accent: #C7F36B;
+  --accent-ink: #10130A;
+  --success: #8ED7A2;
+  --focus: #D6FF8C;
+
+  /* Typography */
+  --font-display: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Spacing & Layout */
+  --container-max: 1440px;
+  --gutter: clamp(20px, 4.8vw, 88px);
+  --section-space: clamp(76px, 10.5vw, 176px);
+  --header-height: 76px;
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-pill: 9999px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 200ms;
+  --dur-base: 260ms;
+  --dur-reveal: 560ms;
+}

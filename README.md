@@ -1,125 +1,114 @@
-# Pawan Selotkar — Portfolio Website 🚀
+# Pawan Selotkar — Personal Portfolio
 
-A modern, animated portfolio website showcasing my work as an **AI-First Full Stack Developer** and **Vibe Coder**. Built with React, TypeScript, Three.js, and GSAP with smooth scroll animations powered by Lenis.
+A dark editorial personal portfolio showcasing **Pawan Selotkar** — **Full-Stack Developer & AI Builder** based in Nagpur, India. Built with React, TypeScript, Vite, and React Router with dedicated project case-study pages, responsive layouts, accessible navigation, and restrained motion.
 
-## 🌐 Live Demo
+## Live Site
 
-> _Coming soon on Vercel_
+- **Portfolio:** [portfolio-pawan-eta.vercel.app](https://portfolio-pawan-eta.vercel.app/)
 
-## ✨ Features
+## Features
 
-- **3D Interactive Tech Stack** — Floating spheres with physics simulation using React Three Fiber and Rapier
-- **Smooth Scroll Animations** — Powered by Lenis and GSAP ScrollTrigger
-- **Text Split Animations** — Custom text splitter with character and word-level GSAP animations
-- **Responsive Design** — Fully optimized for desktop, tablet, and mobile
-- **Loading Screen** — Animated loading progress with interactive marquee
-- **Project Showcase** — 8 projects with GitHub and live demo links
-- **Contact Section** — Direct links to email, GitHub, LinkedIn, and Instagram
+- **Editorial Design System** — High-contrast dark palette (`#0B0C0D` background, `#F2F0EA` text, `#C7F36B` accent) with Space Grotesk, Inter, and JetBrains Mono typography.
+- **Responsive Mobile-First Layout** — Tested structure across mobile, tablet, and desktop breakpoints with a keyboard-accessible mobile navigation drawer.
+- **Dedicated Project Case Studies** — Individual routes (`/projects/:slug`) with problem context, approach, key workflows, architecture, challenges, and technology stack.
+- **Structured Data Layer** — All profile copy, projects, experience, achievements, skills, and certifications live cleanly under `src/data/`.
+- **Interactive Filtering & Accordions** — Filterable toolkit categories (no arbitrary percentage bars) and expandable/filterable certifications list.
+- **Accessibility & Performance** — Semantic landmarks, skip-to-content link, visible focus states, `prefers-reduced-motion` support, and a lightweight production bundle (~78 kB gzipped JS).
+- **SEO & Deployment Ready** — Open Graph metadata, custom `favicon.svg`, `robots.txt`, `sitemap.xml`, custom 404 route, and `vercel.json` SPA rewrites.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Category | Technologies |
-|----------|-------------|
-| **Frontend** | React, TypeScript, HTML, CSS |
-| **3D Graphics** | Three.js, React Three Fiber, React Three Drei, Rapier Physics |
-| **Animations** | GSAP, ScrollTrigger, Lenis Smooth Scroll |
-| **Build Tool** | Vite |
+| --- | --- |
+| **Framework** | React 18, TypeScript, Vite 5 |
+| **Routing** | React Router DOM |
+| **Styling** | Modular CSS custom properties (`tokens.css`, `globals.css`, `components.css`) |
+| **Icons** | Lucide React |
+| **Analytics** | Vercel Analytics |
 | **Deployment** | Vercel |
-| **AI Tools** | Prompt Engineering, Gemini API, AI Integration |
 
-## 📁 Project Structure
+## Project Structure
 
-```
+```text
 ├── public/
-│   ├── images/          # Project screenshots and tech stack textures
-│   └── models/          # 3D model files and HDR environments
+│   ├── favicon.svg
+│   ├── robots.txt
+│   ├── sitemap.xml
+│   └── images/                # Real portraits and project screenshots
 ├── src/
-│   ├── components/      # React components (Landing, About, Work, Contact, etc.)
-│   │   ├── Character/   # 3D character scene
-│   │   ├── styles/      # Component-specific CSS
-│   │   └── utils/       # Animation utilities (initialFX, splitText)
-│   ├── utils/           # Text splitter utility
-│   ├── context/         # Loading context provider
-│   ├── config.ts        # All portfolio content and configuration
-│   ├── App.tsx          # Main app component
-│   └── main.tsx         # Entry point
+│   ├── components/
+│   │   ├── layout/            # SiteHeader, MobileNavigation, SiteFooter
+│   │   ├── projects/          # ProjectCard
+│   │   ├── sections/          # Hero, Approach, Work, About, Philosophy,
+│   │   │                      # AtAGlance, Experience, Recognition, Skills,
+│   │   │                      # Certifications, Contact
+│   │   └── ui/                # Reveal, SectionHeading
+│   ├── data/                  # profile, projects, experience, achievements,
+│   │                          # skills, certifications
+│   ├── pages/                 # HomePage, ProjectDetailPage, NotFoundPage
+│   ├── styles/                # tokens.css, globals.css, components.css
+│   ├── App.tsx                # Router and global layout shell
+│   └── main.tsx               # Application entry point
 ├── index.html
+├── vercel.json
 ├── vite.config.ts
 ├── tsconfig.json
 └── package.json
 ```
 
-## 🚀 Getting Started
+## Selected Projects
+
+| # | Project | Focus | Link |
+| --- | --- | --- | --- |
+| 01 | **KhetiSaathi** | AI-powered smart farming assistant (Working Prototype) | [Live App](https://khethisaathi.vercel.app/) |
+| 02 | **CareCircle** | AI-powered elderly care assistant | [Live Demo](https://care-circle-beta.vercel.app/) |
+| 03 | **Nexora** | AI-powered legal services platform | [Live App](https://nexora-olive.vercel.app/) |
+| 04 | **MailMind** | Email triage and response AI agent | [Hugging Face Space](https://huggingface.co/spaces/pawan1812/mailmind-ai-agent) |
+| 05 | **AI Voice Assistant** | Python voice-driven assistant for everyday tasks | [GitHub](https://github.com/Pa18wan/AIVoiceAssistant) |
+| 06 | **Hirable** | Career intelligence and AI resume analysis | [Live App](https://hirable-x.vercel.app/) |
+| 07 | **Hacker House Goa — Card Generator** | Event ID and project card generator | [Live App](https://id-card-sigma-hazel.vercel.app/) |
+| 08 | **SmartAlloc** | Resource allocation web & mobile platform | [GitHub](https://github.com/pawan1812/SmartAlloc-Web-Mobile-application-) |
+
+## Getting Started
 
 ### Prerequisites
 
-- Node.js (v18 or higher)
-- npm or yarn
+- Node.js v18+
+- npm
 
-### Installation
+### Installation & Local Development
 
 ```bash
-# Clone the repository
 git clone https://github.com/pawan1812/Portfolio_pawan.git
-
-# Navigate to project directory
 cd Portfolio_pawan
-
-# Install dependencies
 npm install
-
-# Start development server
 npm run dev
 ```
 
-The app will be running at `http://localhost:5173/`
+Vite starts a local dev server (default `http://localhost:5173/`, or the next free port if 5173 is occupied).
 
-### Build for Production
+### Production Build
 
 ```bash
 npm run build
 ```
 
-The production build will be output to the `dist/` folder.
+Type-checks with `tsc -b` and outputs the production build to `dist/`.
 
-## 📋 Projects Showcased
+### Deploy on Vercel
 
-| # | Project | Description | Links |
-|---|---------|-------------|-------|
-| 1 | **Nexora** | AI-powered legal platform with case classification and advocate matching | [Live](https://nexora-olive.vercel.app/) · [GitHub](https://github.com/Pa18wan/Nexora) |
-| 2 | **SmartAlloc** | Resource allocation web and mobile app with dashboard | [GitHub](https://github.com/pawan1812/SmartAlloc-Web-Mobile-application-) |
-| 3 | **Hirable_x** | Career intelligence platform with AI resume analysis | [Live](https://hirable-x.vercel.app/) · [GitHub](https://github.com/pawan1812/Hirable_x) |
-| 4 | **MindWell** | Mental health web and mobile app with mood tracking | [GitHub](https://github.com/pawan1812/MindWell-Mobile-Web-Application-) |
-| 5 | **FoodieHub** | Food ordering system with admin panel and cart | [GitHub](https://github.com/pawan1812/FoodieHub) |
-| 6 | **ProLearn** | E-learning platform with course management | [GitHub](https://github.com/pawan1812/ProLearn-EducationHUB) |
-| 7 | **AI Voice Assistant** | Python-based AI assistant with speech recognition | [GitHub](https://github.com/Pa18wan/AIVoiceAssistant) |
-| 8 | **Focus Mode** | Browser productivity tool with distraction blocker | [GitHub](https://github.com/pawan1812/Focus-Mode) |
+1. Push the repository to GitHub.
+2. Import `Portfolio_pawan` in [Vercel](https://vercel.com).
+3. Verify the Vite preset (`npm run build`, output directory `dist`). `vercel.json` handles SPA rewrites for `/projects/:slug` routes.
 
-## 🎓 About Me
+## Connect
 
-- **Name:** Pawan Selotkar
-- **Education:** MCA (Pursuing) at IICC, RTMNU Nagpur | B.Com (CA) from DAIMSR, Nagpur (CGPA: 8.14)
-- **Role:** AI-First Full Stack Developer and Vibe Coder
-- **Location:** Nagpur, India
+- **Email:** [pawanselotkar18@gmail.com](mailto:pawanselotkar18@gmail.com)
+- **LinkedIn:** [linkedin.com/in/pawan-selotkar-18dec2004](https://www.linkedin.com/in/pawan-selotkar-18dec2004/)
+- **GitHub:** [@pawan1812](https://github.com/pawan1812) · [@Pa18wan](https://github.com/Pa18wan)
+- **Hugging Face:** [huggingface.co/pawan1812](https://huggingface.co/pawan1812/)
+- **Instagram:** [@pawan_182004](https://www.instagram.com/pawan_182004/)
 
-### Connect with me
+## License
 
-- 🐙 GitHub: [Pa18wan](https://github.com/Pa18wan) · [pawan1812](https://github.com/pawan1812)
-- 💼 LinkedIn: [pawan-selotkar-18dec2004](https://www.linkedin.com/in/pawan-selotkar-18dec2004/)
-- 📸 Instagram: [pawan_182004](https://www.instagram.com/pawan_182004/)
-- 📧 Email: pawanselotkar18@gmail.com
-
-## 🚀 Deploy on Vercel
-
-1. Push this repo to GitHub
-2. Go to [vercel.com](https://vercel.com) and sign in with GitHub
-3. Click **"Add New Project"** → Import `Portfolio_pawan`
-4. Vercel auto-detects Vite. Verify settings:
-   - **Framework Preset:** Vite
-   - **Build Command:** `npm run build`
-   - **Output Directory:** `dist`
-5. Click **Deploy** — done!
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
+Copyright (c) 2026 Pawan Selotkar. All Rights Reserved. See [LICENSE](LICENSE) for full personal license terms.
